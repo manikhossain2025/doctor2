@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080f1d">
+<title>ডা. সারাহ আহমেদ — মেডিসিন বিশেষজ্ঞ | সংস্করণ ৫</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+ --bg:#f4f8fc;--surface:rgba(255,255,255,.72);--surface-solid:#fff;--surface-soft:#eaf2f8;
+ --text:#142338;--muted:#64748b;--line:rgba(100,125,150,.17);
+ --primary:#087f8c;--secondary:#36c7b5;--accent:#7c8cff;
+ --hero-bg:#eaf5f8;--nav-bg:rgba(248,252,255,.72);
+ --shadow:0 20px 60px rgba(26,59,82,.10);
+ --gradient:linear-gradient(120deg,#087f8c 0%,#24b7ac 55%,#7c8cff 100%);
+ --radius:5px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:'Hind Siliguri',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;transition:background .35s,color .35s}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+img{display:block;width:100%;object-fit:cover}
+.container{width:min(1180px,90%);margin-inline:auto}
+.section{padding:112px 0;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11px;letter-spacing:2.2px;text-transform:uppercase;font-weight:800;color:var(--primary)}
+.eyebrow:before{content:"";width:24px;height:1px;background:currentColor}
+.heading{font-family:Manrope,sans-serif;font-size:clamp(32px,4.4vw,52px);line-height:1.12;letter-spacing:-2px;font-weight:800;margin:15px 0 20px}
+.lead{max-width:610px;color:var(--muted);font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 21px;border-radius:5px;background:var(--gradient);color:#fff;font-weight:700;font-size:13px;border:1px solid transparent;box-shadow:0 9px 24px rgba(8,127,140,.2);transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 13px 30px rgba(8,127,140,.27)}
+.btn-ghost{background:var(--surface);color:var(--text);border-color:var(--line);box-shadow:none;backdrop-filter:blur(18px)}
+.btn-ghost:hover{border-color:var(--primary);box-shadow:none}
+.glass{background:var(--surface);border:1px solid rgba(255,255,255,.68);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:var(--shadow)}
+/* NAV — compact action cluster, no oversized gap */
+.site-header{position:fixed;z-index:1000;top:14px;left:0;width:100%;pointer-events:none}
+.nav-shell{width:min(1220px,92%);height:70px;margin:auto;padding:0 18px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid rgba(255,255,255,.62);border-radius:5px;background:var(--nav-bg);backdrop-filter:blur(26px) saturate(160%);-webkit-backdrop-filter:blur(26px) saturate(160%);box-shadow:0 12px 38px rgba(18,43,64,.08);pointer-events:auto;transition:.3s}
+.brand{font-family:Manrope,sans-serif;font-size:19px;font-weight:800;letter-spacing:-.8px;white-space:nowrap}
+.brand em{font-style:normal;color:var(--primary)}
+.nav-links{display:flex;align-items:center;gap:25px;margin-left:auto}
+.nav-links a{font-size:12px;font-weight:700;color:var(--muted);transition:.2s}
+.nav-links a:hover{color:var(--primary)}
+.nav-actions{display:flex;align-items:center;gap:9px;flex-shrink:0}
+.theme-btn{height:42px;width:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:5px;background:var(--surface);color:var(--text);font-size:18px;cursor:pointer;transition:.25s}
+.theme-btn:hover{border-color:var(--primary);transform:translateY(-1px)}
+.nav-cta{padding:12px 17px;font-size:12px;white-space:nowrap}
+.menu-btn{display:none;width:42px;height:42px;border:1px solid var(--line);background:var(--surface);color:var(--text);border-radius:5px;font-size:21px}
+/* HERO */
+.hero{min-height:790px;padding:158px 0 95px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 16%,rgba(124,140,255,.17),transparent 33%),radial-gradient(ellipse at 8% 75%,rgba(54,199,181,.17),transparent 35%),linear-gradient(135deg,#eff8fb 0%,#f7f9ff 52%,#e9f3f8 100%)}
+.hero:after{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(8,127,140,.12);border-radius:50%;right:-190px;bottom:-300px;box-shadow:0 0 0 45px rgba(8,127,140,.025),0 0 0 90px rgba(8,127,140,.02)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:70px}
+.hero-copy .eyebrow{padding:9px 13px;border:1px solid rgba(8,127,140,.16);border-radius:5px;background:rgba(255,255,255,.5);backdrop-filter:blur(12px)}
+.hero h1{font-family:Manrope,sans-serif;font-size:clamp(48px,6vw,76px);line-height:1.04;letter-spacing:-4px;margin:25px 0 17px;font-weight:800}
+.hero h1 span{background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-role{font-size:17px;font-weight:700;margin-bottom:14px}
+.hero-copy>p{font-size:16px;color:var(--muted);max-width:530px}
+.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:30px}
+.hero-proof{display:flex;align-items:center;gap:20px;margin-top:38px;padding-top:24px;border-top:1px solid rgba(89,122,143,.2);max-width:510px}
+.proof-item strong{font-family:Manrope;font-size:23px;display:block;line-height:1.2}
+.proof-item span{font-size:11px;color:var(--muted)}
+.proof-divider{height:36px;width:1px;background:var(--line)}
+.hero-visual{position:relative;max-width:490px;margin-left:auto;width:100%}
+.hero-photo-wrap{padding:10px;border-radius:5px;background:linear-gradient(145deg,rgba(255,255,255,.9),rgba(255,255,255,.2));border:1px solid rgba(255,255,255,.85);box-shadow:0 30px 80px rgba(26,66,87,.16);transform:rotate(1deg)}
+.hero-photo{height:535px;border-radius:3px;object-position:center 25%}
+.floating-card{position:absolute;left:-58px;bottom:42px;padding:17px 20px;display:flex;align-items:center;gap:13px;border-radius:5px;max-width:245px}
+.floating-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:5px;background:var(--gradient);color:white;font-size:20px}
+.floating-card strong{display:block;font-size:13px}.floating-card small{font-size:11px;color:var(--muted)}
+.availability{position:absolute;right:-24px;top:35px;padding:11px 15px;border-radius:5px;font-size:11px;font-weight:800;letter-spacing:.3px}
+.availability i{display:inline-block;width:7px;height:7px;background:#32bd83;border-radius:50%;margin-right:7px;box-shadow:0 0 0 4px rgba(50,189,131,.12)}
+/* STRIP */
+.trust-strip{position:relative;z-index:2;margin-top:-1px;background:var(--surface-solid);border-block:1px solid var(--line)}
+.trust-inner{display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0}
+.trust-cell{text-align:center;border-right:1px solid var(--line)}
+.trust-cell:last-child{border:0}
+.trust-cell strong{display:block;font:800 25px Manrope;color:var(--primary)}
+.trust-cell span{font-size:11px;color:var(--muted);letter-spacing:.5px}
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:85px;align-items:center}
+.about-visual{position:relative;padding:0 28px 28px 0}
+.about-visual:before{content:"";position:absolute;inset:28px 0 0 28px;border:1px solid rgba(8,127,140,.35);border-radius:5px}
+.about-visual img{height:480px;position:relative;border-radius:5px}
+.about-note{position:absolute;right:-12px;bottom:0;padding:18px 22px;border-radius:5px}
+.about-note strong{font:800 28px Manrope;color:var(--primary);display:block}
+.about-note span{font-size:11px;color:var(--muted)}
+.about-copy p{color:var(--muted);margin:14px 0}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:26px 0 30px}
+.check{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}
+.check b{display:grid;place-items:center;width:22px;height:22px;flex-shrink:0;border-radius:50%;background:rgba(54,199,181,.14);color:var(--primary);font-size:12px}
+/* SECTION BACKGROUNDS */
+.soft-section{background:var(--section-bg)}
+.section-head{margin-bottom:48px}
+.section-head.center{text-align:center}
+.section-head.center .lead{margin-inline:auto}
+.section-head.center .eyebrow:before{display:none}
+/* EDUCATION */
+.education-grid{display:grid;grid-template-columns:1fr .85fr;gap:75px;align-items:center}
+.timeline{margin-top:32px;border-left:1px solid rgba(8,127,140,.35);padding-left:27px}
+.timeline-item{position:relative;padding:0 0 28px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-item:before{content:"";position:absolute;left:-33px;top:7px;width:11px;height:11px;background:var(--primary);border:3px solid var(--bg);outline:1px solid rgba(8,127,140,.25);border-radius:50%}
+.timeline-item small{color:var(--primary);font-weight:800;font-size:11px;letter-spacing:1px}
+.timeline-item h3{font-size:17px;margin:5px 0}
+.timeline-item p{font-size:13px;color:var(--muted)}
+.edu-photo{position:relative}
+.edu-photo img{height:460px;border-radius:5px}
+.edu-photo:after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid rgba(8,127,140,.3);border-radius:5px;z-index:-1}
+/* EXPERTISE + SERVICES */
+.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.feature-card{padding:27px 25px;border:1px solid var(--line);border-radius:5px;background:var(--surface);backdrop-filter:blur(16px);transition:.3s}
+.feature-card:hover{transform:translateY(-5px);border-color:rgba(8,127,140,.45);box-shadow:0 18px 40px rgba(8,70,90,.08)}
+.card-icon{width:48px;height:48px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(8,127,140,.12),rgba(124,140,255,.13));color:var(--primary);border-radius:5px;font-size:21px;margin-bottom:21px}
+.feature-card h3{font-size:16px;margin-bottom:9px}
+.feature-card p{font-size:13px;color:var(--muted)}
+.service-number{font:800 27px Manrope;background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:15px}
+.service-card{min-height:190px}
+.service-card h3{margin-bottom:9px}
+/* EXPERIENCE */
+.experience-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:80px;align-items:center}
+.experience-photo{position:relative}
+.experience-photo img{height:485px;border-radius:5px}
+.experience-badge{position:absolute;right:-25px;bottom:28px;padding:19px 22px;border-radius:5px}
+.experience-badge strong{font:800 27px Manrope;color:var(--primary);display:block}
+.experience-badge span{font-size:11px;color:var(--muted)}
+.career-item{padding:19px 0;border-bottom:1px solid var(--line)}
+.career-item:last-child{border:0}
+.career-item small{font-size:11px;letter-spacing:1px;font-weight:800;color:var(--primary)}
+.career-item h3{font-size:17px;margin:4px 0}
+.career-item p{font-size:13px;color:var(--muted)}
+/* ACTIVITIES */
+.activity-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}
+.activity-card{overflow:hidden;border-radius:5px;border:1px solid var(--line);background:var(--surface-solid)}
+.activity-card img{height:225px;transition:transform .5s}
+.activity-card:hover img{transform:scale(1.045)}
+.activity-copy{padding:20px}
+.activity-copy h3{font-size:16px;margin-bottom:6px}
+.activity-copy p{font-size:13px;color:var(--muted)}
+/* TESTIMONIALS */
+.testimonial-card{padding:27px;border:1px solid var(--line);border-radius:5px;background:var(--surface)}
+.stars{color:#e8ad45;letter-spacing:3px;font-size:13px}
+.quote-mark{font:800 48px Georgia;color:var(--primary);line-height:1;margin-top:15px}
+.testimonial-card>p{font-size:13px;color:var(--muted);margin:5px 0 23px}
+.patient{display:flex;align-items:center;gap:12px}
+.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#d7f2ef,#dfe5ff);color:#087f8c;font-weight:800}
+.patient strong{display:block;font-size:13px}.patient small{font-size:11px;color:var(--muted)}
+/* CONTACT */
+.contact-panel{padding:50px;border-radius:5px;background:radial-gradient(circle at 90% 10%,rgba(124,140,255,.18),transparent 35%),linear-gradient(135deg,rgba(8,127,140,.09),rgba(54,199,181,.07));border:1px solid var(--line)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:start}
+.contact-details{margin-top:28px}
+.contact-row{display:flex;gap:13px;margin:18px 0;align-items:center}
+.contact-icon{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:5px;color:var(--primary);background:var(--surface)}
+.contact-row strong{display:block;font-size:13px}.contact-row span{font-size:12px;color:var(--muted)}
+.contact-form{padding:28px;border:1px solid var(--line);border-radius:5px;background:var(--surface);backdrop-filter:blur(18px)}
+.contact-form h3{font:800 21px Manrope;margin-bottom:20px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;padding:12px 13px;margin-bottom:12px;border:1px solid var(--line);border-radius:5px;background:var(--surface-solid);color:var(--text);outline:none;font-size:13px}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{border-color:var(--primary)}
+.contact-form textarea{height:105px;resize:vertical}
+.contact-form ::placeholder{color:#91a0af}
+.contact-form button{width:100%}
+.form-message{font-size:12px;color:var(--primary);margin-top:10px}
+/* FOOTER */
+footer{padding:31px 0;background:#091522;color:#dce8ef}
+.footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-row p{font-size:11px;color:#8fa3b4}
+.footer-social{display:flex;gap:18px;font-size:12px;color:#b9c9d4}
+/* FLOATING CONTACT */
+.floating-contact{position:fixed;right:26px;bottom:25px;z-index:1200;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.contact-menu{display:flex;flex-direction:column;gap:10px;opacity:0;visibility:hidden;transform:translateY(12px) scale(.97);transform-origin:bottom right;transition:.25s}
+.contact-menu.open{opacity:1;visibility:visible;transform:translateY(0) scale(1)}
+.contact-link{display:flex;align-items:center;gap:12px;min-width:166px;padding:10px 15px;border:1px solid var(--line);border-radius:5px;background:var(--surface-solid);box-shadow:0 12px 35px rgba(8,30,50,.12);font-size:12px;font-weight:800}
+.contact-link:hover{transform:translateX(-4px)}
+.social-bubble{width:32px;height:32px;display:grid;place-items:center;color:white;border-radius:50%;font-weight:800}
+.messenger .social-bubble{background:#087ef5}.whatsapp .social-bubble{background:#25d366}
+.floating-toggle{width:58px;height:58px;border:1px solid rgba(255,255,255,.5);border-radius:5px;background:var(--gradient);color:white;font-size:25px;cursor:pointer;box-shadow:0 13px 35px rgba(8,127,140,.28);transition:.25s}
+.floating-toggle:hover{transform:translateY(-3px)}
+/* Reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+/* DARK MODE — deep ink + cool glass */
+body.dark{
+ --bg:#080f1d;--surface:rgba(17,31,49,.72);--surface-solid:#111f31;--surface-soft:#14263a;
+ --text:#edf5ff;--muted:#9aacc0;--line:rgba(165,190,220,.15);
+ --primary:#62d7d0;--secondary:#8d9cff;--accent:#9aa8ff;
+ --hero-bg:#0b1728;--nav-bg:rgba(8,16,29,.72);
+ --shadow:0 22px 70px rgba(0,0,0,.28);
+ --gradient:linear-gradient(120deg,#087f8c 0%,#27b9ae 48%,#788bff 100%);
+}
+body.dark .hero{background:radial-gradient(ellipse at 80% 16%,rgba(124,140,255,.19),transparent 34%),radial-gradient(ellipse at 8% 75%,rgba(54,199,181,.13),transparent 35%),linear-gradient(135deg,#0b1728 0%,#0a1423 55%,#102433 100%)}
+body.dark .nav-shell{border-color:rgba(170,198,220,.14);box-shadow:0 12px 42px rgba(0,0,0,.25)}
+body.dark .hero-photo-wrap{background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.025));border-color:rgba(255,255,255,.16)}
+body.dark .hero-copy .eyebrow{background:rgba(14,36,49,.55);border-color:rgba(98,215,208,.2)}
+body.dark .hero-proof{border-color:var(--line)}
+body.dark .trust-strip{background:#0d1929}
+body.dark .about-visual:before,body.dark .edu-photo:after{border-color:rgba(98,215,208,.3)}
+body.dark .timeline-item:before{border-color:var(--bg)}
+body.dark .feature-card{background:rgba(17,31,49,.66);border-color:var(--line)}
+body.dark .feature-card:hover{box-shadow:0 18px 45px rgba(0,0,0,.25)}
+body.dark .activity-card{background:var(--surface-solid)}
+body.dark .contact-panel{background:radial-gradient(circle at 90% 10%,rgba(124,140,255,.12),transparent 35%),linear-gradient(135deg,rgba(8,127,140,.13),rgba(54,199,181,.045))}
+body.dark .contact-form{background:rgba(13,27,44,.75)}
+body.dark .contact-form input,body.dark .contact-form select,body.dark .contact-form textarea{background:#0c1929;color:#edf5ff;border-color:var(--line)}
+body.dark .contact-form ::placeholder{color:#8296aa}
+body.dark .theme-btn{color:#f5d17a}
+body.dark .contact-link{background:#14253a;color:#edf5ff;border-color:var(--line)}
+/* Responsive */
+@media(max-width:1050px){
+ .nav-links{gap:15px}.nav-links a{font-size:11px}.nav-cta{padding:11px 13px}
+ .hero-grid{gap:45px}.floating-card{left:-25px}
+}
+@media(max-width:900px){
+ .site-header{top:9px}.nav-shell{height:64px;padding:0 13px 0 18px}
+ .menu-btn{display:grid;place-items:center}
+ .nav-links{display:none;position:absolute;top:72px;left:4%;width:92%;padding:20px;background:var(--surface-solid);border:1px solid var(--line);border-radius:5px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:15px}
+ .nav-links.open{display:flex}.nav-links a{font-size:13px}.nav-links .nav-cta{display:inline-flex;align-self:flex-start}
+ .hero{padding:140px 0 75px;min-height:auto}.hero-grid,.about-grid,.education-grid,.experience-grid,.contact-grid{grid-template-columns:1fr;gap:48px}
+ .hero-visual{max-width:560px;margin:0 auto}.hero-photo{height:500px}
+ .about-visual{max-width:550px}.edu-photo{max-width:600px}
+ .experience-photo{max-width:600px}
+ .contact-panel{padding:35px}
+}
+@media(max-width:650px){
+ .section{padding:78px 0}.container{width:89%}
+ .brand{font-size:17px}.nav-actions{gap:7px}.theme-btn,.menu-btn{width:38px;height:38px}
+ .nav-cta{display:inline-flex!important;padding:9px 11px;font-size:11px}
+ .hero{padding:125px 0 65px}.hero h1{font-size:49px;letter-spacing:-2.8px}.hero-role{font-size:15px}
+ .hero-copy>p{font-size:14px}.hero-photo{height:390px}.availability{right:-5px;top:18px}.floating-card{left:-5px;bottom:22px}
+ .hero-proof{gap:12px}.proof-item strong{font-size:19px}.proof-item span{font-size:9px}
+ .trust-inner{grid-template-columns:repeat(2,1fr);row-gap:20px}.trust-cell:nth-child(2){border:0}
+ .trust-cell strong{font-size:22px}
+ .about-visual img{height:370px}.about-note{right:-5px}
+ .checks{grid-template-columns:1fr}
+ .edu-photo img{height:350px}
+ .cards-grid,.activity-grid{grid-template-columns:1fr}
+ .experience-photo img{height:360px}.experience-badge{right:-5px}
+ .activity-card img{height:220px}
+ .contact-panel{padding:24px 17px}.contact-form{padding:20px}
+ .form-grid{grid-template-columns:1fr;gap:0}
+ .footer-row{justify-content:center;text-align:center;flex-direction:column}
+ .floating-contact{right:17px;bottom:18px}.floating-toggle{width:54px;height:54px}
+}
+
+/* Refined Bengali visual system */
+:root{--radius:16px;--shadow:none}
+*{box-shadow:none!important}
+body{font-family:'Hind Siliguri',sans-serif;font-size:16px}
+button,input,select,textarea{font-family:'Hind Siliguri',sans-serif}
+.heading,.hero h1,.brand,.proof-item strong,.trust-cell strong,.about-note strong,
+.timeline-item h3,.experience-badge strong,.service-number,.contact-form h3{font-family:'Hind Siliguri',sans-serif;letter-spacing:0}
+.heading{font-size:clamp(30px,4vw,46px);line-height:1.22;font-weight:700}
+.hero h1{font-size:clamp(44px,5.4vw,68px);line-height:1.16;letter-spacing:0}
+.eyebrow{font-size:13px;letter-spacing:.2px;text-transform:none;font-weight:700}
+.lead,.hero-copy>p{font-size:17px;line-height:1.85}
+.btn{border-radius:12px;padding:13px 23px;font-size:15px;font-weight:600;box-shadow:none!important}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}
+.btn-ghost{border-radius:12px}
+.site-header{top:16px}
+.nav-shell{border-radius:16px;box-shadow:none!important}
+.brand{font-size:21px;font-weight:700}
+.nav-links a{font-size:14px}
+.nav-actions{gap:8px}
+.theme-btn,.menu-btn{border-radius:12px}
+.nav-cta{display:inline-flex!important;padding:11px 19px;font-size:14px;white-space:nowrap}
+.hero-grid,.about-grid,.education-grid,.experience-grid,.contact-grid{align-items:stretch}
+.hero-copy,.hero-visual,.about-copy,.about-visual,.education-grid>div,.experience-grid>div,.contact-grid>div{height:100%}
+.hero-copy{min-height:560px;display:flex;flex-direction:column;justify-content:center}.hero-visual{min-height:560px;display:flex;flex-direction:column;justify-content:center}
+.hero-photo-wrap{border-radius:22px;padding:0;overflow:hidden;border:0;background:transparent;transform:none}
+.hero-photo{height:560px;border-radius:22px}
+.floating-card,.availability,.about-note,.experience-badge{border-radius:14px}
+.floating-icon,.card-icon,.contact-icon{border-radius:12px}
+.glass{box-shadow:none!important}
+.about-grid{gap:64px}
+.about-visual{min-height:470px;display:flex;align-items:stretch}
+.about-visual img{height:100%;min-height:470px;border-radius:18px}
+.about-visual:before{border-radius:18px}
+.about-note{right:-8px}
+.education-grid{gap:64px}
+.edu-photo{height:100%;min-height:460px}
+.edu-photo img{height:100%;min-height:460px;border-radius:18px}
+.edu-photo:after{border-radius:18px}
+.experience-grid{gap:64px}
+.experience-photo{height:100%;min-height:460px}
+.experience-photo img{height:100%;min-height:460px;border-radius:18px}
+.feature-card,.activity-card,.testimonial-card,.contact-panel,.contact-form{border-radius:16px;box-shadow:none!important}
+.feature-card{padding:28px}
+.feature-card:hover{box-shadow:none!important;transform:translateY(-3px)}
+.activity-card img{height:230px}
+.contact-panel{padding:48px}
+.contact-form{padding:30px}
+.contact-form input,.contact-form select,.contact-form textarea{border-radius:10px;font-size:15px;padding:13px 14px}
+.contact-form button{border-radius:12px}
+.contact-link{border-radius:12px;box-shadow:none!important}
+.floating-toggle{border-radius:16px;box-shadow:none!important}
+.trust-strip{box-shadow:none!important}
+
+
+@media(max-width:1050px){
+ .nav-links{gap:12px}.nav-links a{font-size:13px}
+ .hero-grid{gap:36px}
+}
+@media(max-width:900px){
+ .hero-grid,.about-grid,.education-grid,.experience-grid,.contact-grid{align-items:stretch}
+ .hero-copy,.hero-visual,.about-copy,.about-visual,.education-grid>div,.experience-grid>div,.contact-grid>div{height:auto}
+ .about-visual img,.edu-photo img,.experience-photo img{height:420px;min-height:0}
+ .edu-photo,.experience-photo{min-height:0}
+}
+@media(max-width:650px){
+ .nav-shell{gap:8px;padding:0 10px 0 14px}
+ .brand{font-size:16px}
+ .nav-actions{gap:6px}
+ .nav-cta{padding:8px 10px;font-size:11px}
+ .theme-btn,.menu-btn{width:36px;height:36px}
+ .hero-copy{min-height:0}.hero-visual{min-height:0}
+ .hero h1{font-size:43px;letter-spacing:0}
+ .hero-photo{height:380px}
+ .about-visual img,.edu-photo img,.experience-photo img{height:350px}
+ .contact-panel{padding:22px 16px}
+}
+
+
+/* ===== Visual refinement pass: grid, color, natural columns, theme ===== */
+:root{
+ --bg:#f5f8fc;--surface:rgba(255,255,255,.82);--surface-solid:#fff;
+ --surface-soft:#edf3fa;--text:#14243a;--muted:#60738a;
+ --line:rgba(37,69,101,.14);--primary:#087f8c;--secondary:#39b9a9;
+ --accent:#7567e8;--radius:20px;
+}
+body{font-family:'Hind Siliguri',sans-serif;background-color:var(--bg);position:relative}
+body:before{
+ content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+ background-image:linear-gradient(rgba(40,90,125,.055) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(40,90,125,.055) 1px,transparent 1px);
+ background-size:36px 36px;
+ mask-image:linear-gradient(to bottom,black,rgba(0,0,0,.35));
+}
+body:after{
+ content:"";position:fixed;width:440px;height:440px;right:-180px;top:24%;
+ z-index:-1;pointer-events:none;border-radius:50%;
+ background:radial-gradient(circle,rgba(80,190,183,.12),transparent 68%);
+ animation:ambientDrift 16s ease-in-out infinite alternate;
+}
+@keyframes ambientDrift{from{transform:translate3d(0,-18px,0) scale(.92)}to{transform:translate3d(-70px,42px,0) scale(1.12)}}
+.hero{isolation:isolate;background:
+ radial-gradient(circle at 82% 20%,rgba(117,103,232,.13),transparent 27%),
+ radial-gradient(circle at 12% 78%,rgba(57,185,169,.13),transparent 30%),
+ transparent!important}
+.hero:before{
+ content:"";position:absolute;z-index:-1;width:340px;height:340px;left:-210px;top:10%;
+ border:1px solid rgba(8,127,140,.2);border-radius:42% 58% 63% 37% / 43% 42% 58% 57%;
+ animation:shapeFloat 18s ease-in-out infinite alternate;
+}
+.hero:after{
+ content:"";position:absolute;z-index:-1;width:180px;height:180px;right:3%;bottom:4%;
+ border:1px solid rgba(117,103,232,.22);border-radius:50%;
+ box-shadow:0 0 0 24px rgba(117,103,232,.035),0 0 0 48px rgba(57,185,169,.025);
+ animation:shapeFloat 14s ease-in-out infinite alternate-reverse;
+}
+@keyframes shapeFloat{from{transform:translate3d(0,0,0) rotate(-8deg)}to{transform:translate3d(18px,-24px,0) rotate(12deg)}}
+.section{background:transparent!important}
+.soft-section{background:linear-gradient(120deg,rgba(8,127,140,.035),rgba(117,103,232,.035))!important}
+.hero-copy .eyebrow{
+ display:inline-flex!important;width:max-content!important;max-width:100%;
+ align-self:flex-start;padding:7px 13px!important;border-radius:999px!important;
+ background:linear-gradient(100deg,rgba(57,185,169,.13),rgba(117,103,232,.10))!important;
+ border:1px solid rgba(8,127,140,.22)!important;
+}
+.eyebrow{width:max-content;max-width:100%;border-radius:999px}
+.btn{border-radius:14px!important}
+.theme-btn,.menu-btn{border-radius:13px!important}
+.nav-shell{border-radius:18px!important}
+.hero-photo-wrap,.hero-photo,.about-visual img,.edu-photo img,.experience-photo img{border-radius:24px!important}
+.floating-card,.availability,.about-note,.experience-badge{border-radius:17px!important}
+.feature-card,.activity-card,.testimonial-card,.contact-panel,.contact-form{border-radius:20px!important}
+.feature-card,.activity-card,.testimonial-card{position:relative;overflow:hidden}
+.feature-card:before,.testimonial-card:before{
+ content:"";position:absolute;width:140px;height:140px;right:-65px;top:-70px;
+ border-radius:50%;background:var(--card-glow,rgba(57,185,169,.14));pointer-events:none;
+}
+.feature-card:nth-child(3n+1){--card-glow:rgba(57,185,169,.19);background:linear-gradient(145deg,rgba(57,185,169,.10),var(--surface))!important}
+.feature-card:nth-child(3n+2){--card-glow:rgba(117,103,232,.18);background:linear-gradient(145deg,rgba(117,103,232,.10),var(--surface))!important}
+.feature-card:nth-child(3n){--card-glow:rgba(239,160,93,.18);background:linear-gradient(145deg,rgba(239,160,93,.10),var(--surface))!important}
+.activity-card:nth-child(3n+1){background:linear-gradient(145deg,rgba(57,185,169,.11),var(--surface-solid))!important}
+.activity-card:nth-child(3n+2){background:linear-gradient(145deg,rgba(117,103,232,.11),var(--surface-solid))!important}
+.activity-card:nth-child(3n){background:linear-gradient(145deg,rgba(239,160,93,.12),var(--surface-solid))!important}
+.card-icon,.contact-icon,.service-number{border-radius:14px!important}
+.contact-panel{padding:clamp(24px,4vw,48px)!important}
+.contact-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr)!important;align-items:start!important;gap:clamp(26px,4vw,56px)!important}
+.contact-grid>.reveal,.contact-grid>.contact-form{height:auto!important;min-height:0!important;align-self:start!important}
+.contact-form{padding:clamp(20px,2.6vw,32px)!important;margin:0!important}
+.contact-details{margin-bottom:0}
+.contact-form textarea{height:86px!important}
+.form-grid{gap:10px!important}
+.contact-form input,.contact-form select,.contact-form textarea{margin-bottom:10px!important;padding:11px 13px!important}
+.contact-form h3{margin-bottom:14px!important}
+.contact-form button{margin-top:2px}
+.contact-row{margin:15px 0!important}
+.contact-row:last-child{margin-bottom:0!important}
+.contact-panel .lead{max-width:440px}
+.contact-form .form-message{min-height:0}
+.reveal{transition:opacity .7s ease,transform .7s cubic-bezier(.2,.75,.2,1)}
+.feature-card,.activity-card,.testimonial-card{transition:transform .35s ease,border-color .35s ease,background .35s ease}
+.feature-card:hover,.activity-card:hover,.testimonial-card:hover{transform:translateY(-5px)}
+/* Complete dark theme coverage across every section and nested surface */
+body.dark{
+ --bg:#091321;--surface:rgba(17,32,51,.88);--surface-solid:#112137;
+ --surface-soft:#172b42;--text:#edf5ff;--muted:#a8b8ca;
+ --line:rgba(174,199,225,.16);--primary:#6bd9d0;--secondary:#8ce0cf;
+ --accent:#a69aff;
+ background-color:var(--bg)!important;color:var(--text)!important;
+}
+body.dark:before{background-image:linear-gradient(rgba(161,191,220,.065) 1px,transparent 1px),linear-gradient(90deg,rgba(161,191,220,.065) 1px,transparent 1px)}
+body.dark .section,body.dark main,body.dark .soft-section{background-color:transparent!important;color:var(--text)!important}
+body.dark .soft-section{background:linear-gradient(120deg,rgba(107,217,208,.055),rgba(166,154,255,.055))!important}
+body.dark :is(h1,h2,h3,h4,p,li,label,strong,small,span){color:inherit}
+body.dark :is(.lead,.hero-copy>p,.contact-row span,.muted,.section p){color:var(--muted)}
+body.dark :is(.feature-card,.activity-card,.testimonial-card,.contact-panel,.contact-form,.about-note,.floating-card,.availability,.hero-proof,.trust-strip,.contact-link,.nav-shell){
+ color:var(--text)!important;border-color:var(--line)!important;
+}
+body.dark .feature-card:nth-child(3n+1){background:linear-gradient(145deg,rgba(57,185,169,.15),rgba(17,32,51,.92))!important}
+body.dark .feature-card:nth-child(3n+2){background:linear-gradient(145deg,rgba(117,103,232,.17),rgba(17,32,51,.92))!important}
+body.dark .feature-card:nth-child(3n){background:linear-gradient(145deg,rgba(239,160,93,.13),rgba(17,32,51,.92))!important}
+body.dark .activity-card:nth-child(3n+1){background:linear-gradient(145deg,rgba(57,185,169,.13),var(--surface-solid))!important}
+body.dark .activity-card:nth-child(3n+2){background:linear-gradient(145deg,rgba(117,103,232,.15),var(--surface-solid))!important}
+body.dark .activity-card:nth-child(3n){background:linear-gradient(145deg,rgba(239,160,93,.13),var(--surface-solid))!important}
+body.dark :is(.contact-form input,.contact-form select,.contact-form textarea){
+ background:#0b192a!important;color:#edf5ff!important;border-color:var(--line)!important;
+}
+body.dark :is(.contact-form input,.contact-form select,.contact-form textarea)::placeholder{color:#93a8bd!important}
+body.dark .nav-links{background:transparent!important;border:0!important;box-shadow:none!important}
+body.dark .nav-links a{background:transparent!important;box-shadow:none!important}
+body.dark .hero-copy .eyebrow{background:linear-gradient(100deg,rgba(57,185,169,.16),rgba(117,103,232,.14))!important}
+body.dark .btn-ghost{background:rgba(20,39,60,.8)!important;color:var(--text)!important;border-color:var(--line)!important}
+body.dark footer{background:#07101c!important;color:#dce8ef!important}
+@media(max-width:900px){
+ .contact-grid{grid-template-columns:1fr!important;gap:28px!important}
+ .contact-grid>.reveal,.contact-grid>.contact-form{height:auto!important}
+}
+@media(max-width:650px){
+ .hero-copy .eyebrow{font-size:12px}
+ .contact-panel{padding:22px 16px!important}
+ .contact-grid{gap:24px!important}
+ .hero:before{width:220px;height:220px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+
+
+/* V3 corrections: natural content height, clean dark navigation, single inset image overlay */
+.contact-grid{align-items:start!important}
+.contact-grid>.reveal,.contact-grid>.contact-form{height:auto!important;min-height:0!important;align-self:start!important}
+.contact-panel{height:auto!important}
+body.dark .nav-links{background:transparent!important;border:0!important;box-shadow:none!important}
+body.dark .nav-links a{background:transparent!important;box-shadow:none!important}
+.floating-card{left:auto!important;right:10px!important;bottom:10px!important;max-width:min(245px,calc(100% - 20px))!important;padding:12px 14px!important}
+.hero-photo-wrap{position:relative;overflow:hidden}
+.hero-visual{padding:0!important}
+.hero-visual .floating-card{z-index:2}
+.theme-btn i,.menu-btn i,.btn i,.floating-toggle i,.contact-icon i,.card-icon i,.floating-icon i{line-height:1}
+@media(max-width:700px){.floating-card{right:10px!important;bottom:10px!important;left:auto!important}}
+
+
+
+/* V4 responsive navigation: edge-to-edge dropdown and theme control inside menu */
+.theme-label{display:none}
+@media(max-width:900px){
+ .site-header{top:0!important;left:0!important;width:100%!important;padding:0!important}
+ .nav-shell{width:100%!important;max-width:none!important;height:64px!important;margin:0!important;padding:0 16px!important;gap:12px!important;border-radius:0!important;border-left:0!important;border-right:0!important;border-top:0!important;box-shadow:none!important}
+ .nav-links{display:none!important;position:absolute!important;top:64px!important;left:0!important;right:0!important;width:100%!important;max-width:none!important;margin:0!important;padding:14px 16px 18px!important;gap:0!important;flex-direction:column!important;align-items:stretch!important;background:var(--surface-solid)!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important}
+ .nav-links.open{display:flex!important}
+ .nav-links>a{display:block!important;width:100%!important;padding:11px 0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;font-size:14px!important}
+ .nav-links .theme-btn{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important;width:100%!important;height:auto!important;min-height:44px!important;margin:8px 0 0!important;padding:10px 0!important;border:0!important;border-top:1px solid var(--line)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;color:var(--text)!important;text-align:left!important}
+ .nav-links .theme-label{display:inline!important;font-size:14px!important;font-weight:700!important}
+ .nav-actions{margin-left:auto!important}
+ .nav-actions .nav-cta{display:inline-flex!important}
+}
+@media(max-width:650px){
+ .nav-shell{padding:0 14px!important}
+ .nav-links{padding:12px 14px 16px!important}
+}
+
+
+
+/* V5: visible mobile dropdown surface, consistent 15px page gutters, icon-only chat options */
+@media(max-width:620px){
+ .container{width:calc(100% - 30px)!important;max-width:none!important;margin-left:15px!important;margin-right:15px!important}
+}
+@media(max-width:900px){
+ .nav-links{background:var(--surface-solid)!important;background-color:var(--surface-solid)!important;opacity:1!important;}
+ body.dark .nav-links{background:var(--surface-solid)!important;background-color:var(--surface-solid)!important;}
+}
+.floating-contact .contact-menu{gap:10px!important}
+.floating-contact .contact-link{min-width:0!important;width:48px!important;height:48px!important;padding:0!important;display:grid!important;place-items:center!important;border:0!important;border-radius:50%!important;box-shadow:0 8px 24px rgba(8,30,50,.2)!important;background:transparent!important;font-size:0!important;line-height:0!important}
+.floating-contact .social-bubble{width:48px!important;height:48px!important;border-radius:50%!important;font-size:23px!important;line-height:1!important}
+.floating-contact .social-bubble i{font-size:23px!important;line-height:1!important}
+
+</style>
+</head>
+<body>
+<header class="site-header">
+ <div class="nav-shell">
+  <a href="#" class="brand">ডা. <em>সারাহ আহমেদ</em></a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#about">পরিচিতি</a><a href="#education">শিক্ষাগত যোগ্যতা</a><a href="#expertise">বিশেষজ্ঞতা</a><a href="#services">সেবাসমূহ</a><a href="#experience">অভিজ্ঞতা</a><a href="#contact">যোগাযোগ</a>
+   <button class="theme-btn" id="themeToggle" aria-label="লাইট মোড চালু করুন" title="থিম পরিবর্তন করুন"><i id="themeIcon" class="fa-solid fa-sun" aria-hidden="true"></i><span class="theme-label">থিম পরিবর্তন</span></button>
+  </nav>
+  <div class="nav-actions">
+   <a href="#contact" class="btn nav-cta">অ্যাপয়েন্টমেন্ট নিন <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+   <button class="menu-btn" id="menuBtn" aria-label="মেনু খুলুন" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+  </div>
+ </div>
+</header>
+
+<main>
+<!-- ০১: মূল পরিচিতি -->
+<section class="hero">
+ <div class="container hero-grid">
+  <div class="hero-copy reveal">
+   <span class="eyebrow">চিকিৎসক পরিচিতি</span>
+   <h1>আপনার সুস্থতাই <span>আমার অগ্রাধিকার।</span></h1>
+   <div class="hero-role">ডা. সারাহ আহমেদ <span style="color:var(--primary)">·</span> এমবিবিএস, এফসিপিএস (মেডিসিন)</div>
+   <p>অভিজ্ঞ মেডিসিন বিশেষজ্ঞ হিসেবে সঠিক রোগ নির্ণয়, সহজ পরামর্শ এবং আন্তরিক চিকিৎসাসেবা দেওয়াই আমার লক্ষ্য।</p>
+   <div class="hero-actions"><a class="btn" href="#contact">পরামর্শ নিন <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a><a class="btn btn-ghost" href="#about">পরিচিতি দেখুন</a></div>
+   <div class="hero-proof">
+    <div class="proof-item"><strong>১২+</strong><span>বছরের অভিজ্ঞতা</span></div><div class="proof-divider"></div>
+    <div class="proof-item"><strong>৫,০০০+</strong><span>রোগী দেখেছেন</span></div><div class="proof-divider"></div>
+    <div class="proof-item"><strong>এমবিবিএস</strong><span>এফসিপিএস ডিগ্রিধারী</span></div>
+   </div>
+  </div>
+  <div class="hero-visual reveal">
+   <div class="hero-photo-wrap"><img class="hero-photo" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1100&q=90" alt="চিকিৎসকের পেশাদার ছবি"></div>
+   <div class="floating-card glass"><div class="floating-icon"><i class="fa-solid fa-user-doctor" aria-hidden="true"></i></div><div><strong>আন্তরিক চিকিৎসাসেবা</strong><small>অভিজ্ঞতা • যত্ন • আস্থা</small></div></div>
+  </div>
+ </div>
+</section>
+
+<div class="trust-strip"><div class="container trust-inner">
+ <div class="trust-cell"><strong>১২+</strong><span>বছরের অভিজ্ঞতা</span></div><div class="trust-cell"><strong>৫,০০০+</strong><span>রোগী দেখেছেন</span></div><div class="trust-cell"><strong>০৮+</strong><span>পেশাগত প্রশিক্ষণ</span></div><div class="trust-cell"><strong>০২</strong><span>চিকিৎসা ডিগ্রি</span></div>
+</div></div>
+
+<!-- ০২ ABOUT -->
+<section class="section" id="about"><div class="container about-grid">
+ <div class="about-visual reveal"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=90" alt="চিকিৎসাসেবায় নিয়োজিত চিকিৎসক"><div class="about-note glass"><strong>১২+ বছর</strong><span>বছরের চিকিৎসা অভিজ্ঞতা</span></div></div>
+ <div class="about-copy reveal"><span class="eyebrow">আমার সম্পর্কে</span><h2 class="heading">জ্ঞানভিত্তিক চিকিৎসা, যত্নে আন্তরিকতা।</h2>
+  <p>I am ডা. সারাহ আহমেদ, a কনসালট্যান্ট, মেডিসিন with more than 12 years of experience in assessing and managing a wide range of adult medical conditions.</p>
+  <p>আমি বিশ্বাস করি, রোগীর কথা মনোযোগ দিয়ে শোনার মধ্য দিয়েই ভালো চিকিৎসার শুরু। আধুনিক চিকিৎসাবিজ্ঞানের পাশাপাশি সহজ ভাষায় পরামর্শ, সম্মান ও ব্যক্তিভিত্তিক সেবাকে গুরুত্ব দিই।</p>
+  <div class="checks"><div class="check"><b>✓</b> রোগীর প্রয়োজনকে অগ্রাধিকার</div><div class="check"><b>✓</b> প্রমাণভিত্তিক চিকিৎসা</div><div class="check"><b>✓</b> সহজ ও স্পষ্ট পরামর্শ</div><div class="check"><b>✓</b> নৈতিক চিকিৎসাচর্চা</div></div>
+  <a class="btn" href="#contact">যোগাযোগ করুন <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+ </div>
+</div></section>
+
+<!-- ০৩: শিক্ষাগত যোগ্যতা -->
+<section class="section soft-section" id="education"><div class="container education-grid">
+ <div class="reveal"><span class="eyebrow">শিক্ষাগত পটভূমি</span><h2 class="heading">শিক্ষাগত যোগ্যতা ও প্রশিক্ষণ</h2><p class="lead">নিয়মিত শেখা ও পেশাগত উন্নয়নের মাধ্যমে অর্জিত শিক্ষাগত ভিত্তি।</p>
+  <div class="timeline">
+   <div class="timeline-item"><small>২০১৫ — ২০১৯</small><h3>এফসিপিএস — মেডিসিন</h3><p>বাংলাদেশ কলেজ অব ফিজিশিয়ানস অ্যান্ড সার্জনস</p></div>
+   <div class="timeline-item"><small>২০০৫ — ২০১০</small><h3>এমবিবিএস</h3><p>ঢাকা মেডিকেল কলেজ</p></div>
+   <div class="timeline-item"><small>চলমান পেশাগত শিক্ষা</small><h3>উন্নত চিকিৎসা প্রশিক্ষণ</h3><p>বিভিন্ন পেশাগত কোর্স ও সনদ</p></div>
+  </div>
+ </div>
+ <div class="edu-photo reveal"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=85" alt="চিকিৎসা শিক্ষা ও ক্লিনিক্যাল প্রশিক্ষণ"></div>
+</div></section>
+
+<!-- ০৪: বিশেষজ্ঞতা -->
+<section class="section" id="expertise"><div class="container">
+ <div class="section-head center reveal"><span class="eyebrow">চিকিৎসার বিশেষ ক্ষেত্র</span><h2 class="heading">চিকিৎসার বিশেষ ক্ষেত্র</h2><p class="lead">প্রাপ্তবয়স্কদের স্বাস্থ্যসেবার গুরুত্বপূর্ণ ক্ষেত্রে জ্ঞান ও বাস্তব অভিজ্ঞতা।</p></div>
+ <div class="cards-grid">
+  <article class="feature-card reveal"><div class="card-icon"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i></div><h3>মেডিসিন</h3><p>প্রাপ্তবয়স্কদের সাধারণ ও জটিল রোগের মূল্যায়ন ও চিকিৎসা।</p></article>
+  <article class="feature-card reveal"><div class="card-icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div><h3>ডায়াবেটিস ব্যবস্থাপনা</h3><p>ডায়াবেটিস নিয়ন্ত্রণ, নিয়মিত পর্যবেক্ষণ ও জীবনযাপনবিষয়ক পরামর্শ।</p></article>
+  <article class="feature-card reveal"><div class="card-icon"><i class="fa-solid fa-heartbeat" aria-hidden="true"></i></div><h3>উচ্চ রক্তচাপ</h3><p>রক্তচাপ পরীক্ষা, চিকিৎসা পরিকল্পনা ও পরবর্তী পর্যবেক্ষণ।</p></article>
+  <article class="feature-card reveal"><div class="card-icon"><i class="fa-solid fa-kit-medical" aria-hidden="true"></i></div><h3>জ্বর ও সংক্রমণ</h3><p>সাধারণ সংক্রমণজনিত সমস্যার পরীক্ষা ও চিকিৎসা।</p></article>
+  <article class="feature-card reveal"><div class="card-icon"><i class="fa-solid fa-notes-medical" aria-hidden="true"></i></div><h3>পরিপাকতন্ত্রের সমস্যা</h3><p>পেট ও পরিপাকতন্ত্রের বিভিন্ন সমস্যায় পরামর্শ।</p></article>
+  <article class="feature-card reveal"><div class="card-icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></div><h3>প্রতিরোধমূলক স্বাস্থ্যসেবা</h3><p>স্বাস্থ্য পরীক্ষা, ঝুঁকি নিরূপণ ও রোগ প্রতিরোধের পরামর্শ।</p></article>
+ </div>
+</div></section>
+
+<!-- ০৫: চিকিৎসাসেবা -->
+<section class="section soft-section" id="services"><div class="container">
+ <div class="section-head center reveal"><span class="eyebrow">যেসব সেবা পাবেন</span><h2 class="heading">চিকিৎসাসেবা</h2><p class="lead">চিকিৎসার প্রতিটি ধাপে রোগীর প্রয়োজন অনুযায়ী সেবা।</p></div>
+ <div class="cards-grid">
+  <article class="feature-card service-card reveal"><div class="service-number">01</div><h3>সাধারণ পরামর্শ</h3><p>শারীরিক সমস্যা মূল্যায়ন, রোগ নির্ণয় ও চিকিৎসার পরামর্শ।</p></article>
+  <article class="feature-card service-card reveal"><div class="service-number">০২</div><h3>ফলো-আপ পরামর্শ</h3><p>উপসর্গ ও চিকিৎসার অগ্রগতি পর্যালোচনা এবং পরবর্তী করণীয়।</p></article>
+  <article class="feature-card service-card reveal"><div class="service-number">03</div><h3>দীর্ঘমেয়াদি রোগের চিকিৎসা</h3><p>দীর্ঘমেয়াদি রোগের নিয়মিত পর্যবেক্ষণ ও পরামর্শ।</p></article>
+  <article class="feature-card service-card reveal"><div class="service-number">04</div><h3>স্বাস্থ্য পরীক্ষা</h3><p>নিয়মিত স্বাস্থ্য পরীক্ষা ও প্রতিরোধমূলক পরামর্শ।</p></article>
+  <article class="feature-card service-card reveal"><div class="service-number">05</div><h3>স্বাস্থ্যবিষয়ক পরামর্শ</h3><p>স্বাস্থ্য সমস্যার সহজ ব্যাখ্যা ও করণীয় সম্পর্কে পরামর্শ।</p></article>
+  <article class="feature-card service-card reveal"><div class="service-number">06</div><h3>রোগী কাউন্সেলিং</h3><p>ওষুধ, জীবনযাপন ও রোগ নিয়ন্ত্রণে প্রয়োজনীয় দিকনির্দেশনা।</p></article>
+ </div>
+</div></section>
+
+<!-- ০৬: অভিজ্ঞতা -->
+<section class="section" id="experience"><div class="container experience-grid">
+ <div class="experience-photo reveal"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=900&q=85" alt="রোগীকে চিকিৎসাসেবা দিচ্ছেন চিকিৎসক"><div class="experience-badge glass"><strong>১২+ বছর</strong><span>পেশাগত চিকিৎসা অভিজ্ঞতা</span></div></div>
+ <div class="reveal"><span class="eyebrow">পেশাগত অভিজ্ঞতা</span><h2 class="heading">রোগীর সেবায় গড়ে ওঠা অভিজ্ঞতা</h2><p class="lead">বিভিন্ন চিকিৎসাপদে কাজের অভিজ্ঞতা আমার দায়িত্বশীল চিকিৎসাসেবার দৃষ্টিভঙ্গি গড়ে তুলেছে।</p>
+  <div class="career-item"><small>2০২1 — বর্তমান</small><h3>সিনিয়র কনসালট্যান্ট, মেডিসিন</h3><p>এবিসি স্পেশালাইজড হাসপাতাল, ধানমন্ডি, ঢাকা</p></div>
+  <div class="career-item"><small>২০১৭ — ২০২১</small><h3>কনসালট্যান্ট, মেডিসিন</h3><p>এক্সওয়াইজেড মেডিকেল কলেজ হাসপাতাল</p></div>
+  <div class="career-item"><small>২০১২ — ২০১৭</small><h3>মেডিকেল অফিসার</h3><p>জেনারেল হাসপাতাল, বাংলাদেশ</p></div>
+ </div>
+</div></section>
+
+<!-- ০৭: পেশাগত কার্যক্রম -->
+<section class="section soft-section"><div class="container">
+ <div class="section-head center reveal"><span class="eyebrow">ক্লিনিকের বাইরেও</span><h2 class="heading">পেশাগত কার্যক্রম</h2><p class="lead">চিকিৎসাবিজ্ঞানের হালনাগাদ জ্ঞান, পেশাগত উন্নয়ন ও জনস্বাস্থ্য কার্যক্রমে যুক্ত থাকা।</p></div>
+ <div class="activity-grid">
+  <article class="activity-card reveal"><img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=85" alt="চিকিৎসা সম্মেলন"><div class="activity-copy"><h3>চিকিৎসা সম্মেলন</h3><p>চিকিৎসা সম্মেলন ও জ্ঞান বিনিময়মূলক অনুষ্ঠানে অংশগ্রহণ।</p></div></article>
+  <article class="activity-card reveal"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=85" alt="পেশাগত প্রশিক্ষণ"><div class="activity-copy"><h3>পেশাগত প্রশিক্ষণ</h3><p>নিয়মিত চিকিৎসা শিক্ষা ও দক্ষতা উন্নয়ন।</p></div></article>
+  <article class="activity-card reveal"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=85" alt="স্বাস্থ্য সচেতনতা"><div class="activity-copy"><h3>স্বাস্থ্য সচেতনতা</h3><p>সচেতন সিদ্ধান্ত ও স্বাস্থ্যকর অভ্যাস সম্পর্কে প্রচার।</p></div></article>
+ </div>
+</div></section>
+
+<!-- ০৮: রোগীদের মতামত -->
+<section class="section"><div class="container">
+ <div class="section-head center reveal"><span class="eyebrow">রোগীদের অভিজ্ঞতা</span><h2 class="heading">রোগীদের কিছু কথা</h2><p class="lead">চিকিৎসাসেবা গ্রহণের পর রোগীদের মতামত।</p></div>
+ <div class="cards-grid">
+  <article class="testimonial-card reveal"><div class="stars" aria-label="পাঁচ তারকা"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></div><div class="quote-mark">“</div><p>ডাক্তার আমার সমস্যাগুলো মনোযোগ দিয়ে শুনেছেন এবং চিকিৎসার বিষয়গুলো সহজভাবে বুঝিয়েছেন। অভিজ্ঞতাটি ভালো ছিল।</p><div class="patient"><div class="avatar">R</div><div><strong>রহিম উদ্দিন</strong><small>রোগী</small></div></div></article>
+  <article class="testimonial-card reveal"><div class="stars" aria-label="পাঁচ তারকা"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></div><div class="quote-mark">“</div><p>পেশাদার আচরণ ও স্পষ্ট পরামর্শ ভালো লেগেছে। সবকিছু এমনভাবে বুঝিয়েছেন, যা সহজে বুঝতে পেরেছি।</p><div class="patient"><div class="avatar">S</div><div><strong>সুমাইয়া আক্তার</strong><small>রোগী</small></div></div></article>
+  <article class="testimonial-card reveal"><div class="stars" aria-label="পাঁচ তারকা"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i> <i class="fa-solid fa-star"></i></div><div class="quote-mark">“</div><p>যত্ন নিয়ে চিকিৎসা পরামর্শ দিয়েছেন। স্বাস্থ্য সমস্যা ও পরবর্তী করণীয় সম্পর্কে উপকারী দিকনির্দেশনা পেয়েছি।</p><div class="patient"><div class="avatar">K</div><div><strong>করিম আহমেদ</strong><small>রোগী</small></div></div></article>
+ </div>
+</div></section>
+
+<!-- ০৯: চেম্বার ও যোগাযোগ -->
+<section class="section soft-section" id="contact"><div class="container">
+ <div class="contact-panel"><div class="contact-grid">
+  <div class="reveal"><span class="eyebrow">অ্যাপয়েন্টমেন্ট ও যোগাযোগ</span><h2 class="heading">আপনার সুস্থতার যত্নে পাশে আছি।</h2><p class="lead">অ্যাপয়েন্টমেন্ট ও চেম্বার সম্পর্কে জানতে নিচের তথ্য ব্যবহার করে যোগাযোগ করুন।</p>
+   <div class="contact-details">
+    <div class="contact-row"><div class="contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div><div><strong>চেম্বারের ঠিকানা</strong><span>এবিসি স্পেশালাইজড হাসপাতাল, ধানমন্ডি, ঢাকা</span></div></div>
+    <div class="contact-row"><div class="contact-icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></div><div><strong>রোগী দেখার সময়</strong><span>শনিবার – বৃহস্পতিবার · বিকেল ৫টা – রাত ৯টা</span></div></div>
+    <div class="contact-row"><div class="contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div><div><strong>অ্যাপয়েন্টমেন্ট নম্বর</strong><span>+৮৮০ ১৭০০-০০০০০০</span></div></div>
+   </div>
+  </div>
+  <form class="contact-form reveal" id="appointmentForm"><h3>অ্যাপয়েন্টমেন্টের অনুরোধ</h3>
+   <div class="form-grid"><input type="text" placeholder="আপনার নাম" required><input type="tel" placeholder="মোবাইল নম্বর" required></div>
+   <div class="form-grid"><input type="email" placeholder="ইমেইল address"><input type="date" aria-label="পছন্দের তারিখ"></div>
+   <select required><option value="">সেবার ধরন নির্বাচন করুন</option><option>সাধারণ পরামর্শ</option><option>ফলো-আপ পরামর্শ</option><option>স্বাস্থ্যবিষয়ক পরামর্শ</option></select>
+   <textarea placeholder="আপনার সমস্যা বা বার্তা (ঐচ্ছিক)"></textarea>
+   <button class="btn" type="submit">অ্যাপয়েন্টমেন্টের অনুরোধ পাঠান ↗</button><p class="form-message" id="formMessage" role="status"></p>
+  </form>
+ </div></div>
+</div></section>
+</main>
+
+<footer><div class="container footer-row"><a class="brand" href="#" style="color:#fff">ডা. <em>সারাহ আহমেদ</em></a><p>© ২০২৬ ডা. সারাহ আহমেদ। সর্বস্বত্ব সংরক্ষিত।</p><div class="footer-social"><a href="#">ফেসবুক</a><a href="#">লিংকডইন</a><a href="#">ইনস্টাগ্রাম</a></div></div></footer>
+
+<!-- ভাসমান যোগাযোগ বাটন -->
+<div class="floating-contact">
+ <div class="contact-menu" id="contactMenu" aria-hidden="true">
+  <a class="contact-link messenger" href="https://m.me/YOUR_PAGE_USERNAME" target="_blank" rel="noopener" aria-label="মেসেঞ্জারে যোগাযোগ"><span class="social-bubble"><i class="fa-brands fa-facebook-messenger" aria-hidden="true"></i></span></a>
+  <a class="contact-link whatsapp" href="https://wa.me/8801700000000" target="_blank" rel="noopener" aria-label="হোয়াটসঅ্যাপে যোগাযোগ"><span class="social-bubble"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span></a>
+ </div>
+ <button class="floating-toggle" id="messageToggle" aria-label="যোগাযোগের অপশন খুলুন" aria-expanded="false"><i id="messageIcon" class="fa-solid fa-message" aria-hidden="true"></i></button>
+</div>
+
+<script>
+// লাইট ও ডার্ক থিম সংরক্ষণ
+const themeButton=document.getElementById('themeToggle');
+const themeIcon=document.getElementById('themeIcon');
+function applyTheme(mode){
+ const dark=mode==='dark';
+ document.body.classList.toggle('dark',dark);
+ themeIcon.className=dark?'fa-solid fa-moon':'fa-solid fa-sun';
+ themeButton.setAttribute('aria-label',dark?'লাইট মোড চালু করুন':'ডার্ক মোড চালু করুন');
+ try{localStorage.setItem('doctor-portfolio-theme',mode)}catch(e){}
+}
+let initialTheme='light';
+try{initialTheme=localStorage.getItem('doctor-portfolio-theme')||'light'}catch(e){}
+applyTheme(initialTheme);
+themeButton.addEventListener('click',()=>applyTheme(document.body.classList.contains('dark')?'light':'dark'));
+
+// মোবাইল নেভিগেশন
+const menuButton=document.getElementById('menuBtn');
+const nav=document.getElementById('navLinks');
+menuButton.addEventListener('click',()=>{
+ const open=nav.classList.toggle('open');
+ menuButton.innerHTML=open?'<i class="fa-solid fa-xmark" aria-hidden="true"></i>':'<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+ menuButton.setAttribute('aria-expanded',String(open));
+});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+ nav.classList.remove('open');menuButton.innerHTML='<i class="fa-solid fa-bars" aria-hidden="true"></i>';menuButton.setAttribute('aria-expanded','false');
+}));
+
+// মেসেঞ্জার ও হোয়াটসঅ্যাপ অপশন
+const messageButton=document.getElementById('messageToggle');
+const contactMenu=document.getElementById('contactMenu');
+const messageIcon=document.getElementById('messageIcon');
+messageButton.addEventListener('click',()=>{
+ const open=contactMenu.classList.toggle('open');
+ messageIcon.className=open?'fa-solid fa-xmark':'fa-solid fa-message';
+ messageButton.setAttribute('aria-expanded',String(open));
+ messageButton.setAttribute('aria-label',open?'যোগাযোগের অপশন বন্ধ করুন':'যোগাযোগের অপশন খুলুন');
+ contactMenu.setAttribute('aria-hidden',String(!open));
+});
+
+// স্ক্রল করলে কনটেন্ট অ্যানিমেশন
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+ const observer=new IntersectionObserver(items=>items.forEach(item=>{
+  if(item.isIntersecting){item.target.classList.add('visible');observer.unobserve(item.target)}
+ }),{threshold:.12});
+ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'))}
+
+// ডেমো ফর্ম: প্রকাশের আগে কার্যকর বুকিং সার্ভিস যুক্ত করুন।
+document.getElementById('appointmentForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ document.getElementById('formMessage').textContent='এটি একটি ডেমো ফর্ম। বাস্তবে অ্যাপয়েন্টমেন্ট গ্রহণ করতে ফর্মটি বুকিং বা ইমেইল সার্ভিসের সঙ্গে যুক্ত করতে হবে।';
+});
+</script>
+</body>
+</html>

@@ -827,5 +827,52 @@ document.getElementById('appointmentForm').addEventListener('submit',e=>{
  document.getElementById('formMessage').textContent='এটি একটি ডেমো ফর্ম। বাস্তবে অ্যাপয়েন্টমেন্ট গ্রহণ করতে ফর্মটি বুকিং বা ইমেইল সার্ভিসের সঙ্গে যুক্ত করতে হবে।';
 });
 </script>
+
+
+
+ <script>
+(function () {
+    'use strict';
+
+    // Disable Right Click
+    document.addEventListener('contextmenu', function (e) {
+        e.preventDefault();
+    });
+
+    // Disable Text Selection
+    document.addEventListener('selectstart', function (e) {
+        e.preventDefault();
+    });
+
+    // Disable Copy, Cut and Paste
+    ['copy', 'cut', 'paste'].forEach(function (event) {
+        document.addEventListener(event, function (e) {
+            e.preventDefault();
+        });
+    });
+
+    // Disable Dragging
+    document.addEventListener('dragstart', function (e) {
+        e.preventDefault();
+    });
+
+    // Disable Keyboard Shortcuts
+    document.addEventListener('keydown', function (e) {
+        const key = e.key.toLowerCase();
+
+        if (
+            e.key === 'F12' ||
+            (e.ctrlKey && e.shiftKey && ['i', 'j', 'c'].includes(key)) ||
+            (e.ctrlKey && ['u', 's', 'c', 'x', 'v', 'a'].includes(key)) ||
+            (e.metaKey && ['u', 's', 'c', 'x', 'v', 'a'].includes(key))
+        ) {
+            e.preventDefault();
+            e.stopPropagation();
+            return false;
+        }
+    }, true);
+
+})();
+</script>
 </body>
 </html>
